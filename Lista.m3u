@@ -1,1 +1,13 @@
+#EXTM3U
 
+#EXTINF:-1 tvg-id="tvgazeta" tvg-name="TV Gazeta" group-title="Canais Abertos",TV Gazeta
+http://api.new.livestream.com/accounts/5381476/events/2395418/live.m3u8
+
+#EXTINF:-1 tvg-id="tvescola" tvg-name="TV Escola" group-title="Canais Abertos",TV Escola
+http://slrp.sambavideos.sambatech.com/liveevent/acerpTvEscolaABR_1f9a5d00db56b3c3020b6ac3dd693e12/livestream1/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="tvers" tvg-name="TVE RS" group-title="Canais Abertos",TVE RS
+http://selpro1348.procergs.com.br:1935/tve/stve/playlist.m3u8
+
+#EXTINF:-1 tvg-id="loading" tvg-name="Loading" group-title="Canais Abertos",Loading
+http://cdn4.showcase.com.br/live/main_480p/index.m3u8
